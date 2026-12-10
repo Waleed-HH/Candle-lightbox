@@ -27,3 +27,16 @@ h2 {
   margin: 0.3rem 0 2rem;
   font-weight: 600;
 }
+
+.gallery{display: flex;
+    flex-wrap: wrap;
+    justify-content: center;}
+
+.card {
+  max-width: 450px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--surface);
+  cursor: pointer;
+}    
